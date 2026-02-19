@@ -10,13 +10,13 @@
 		"cf-typegen": "wrangler types"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-pool-workers": "^0.8.19",
+		"@cloudflare/vitest-pool-workers": "^0.12.14",
 		"typescript": "^5.5.2",
 		"vitest": "~3.2.0",
-		"wrangler": "^4.41.0"
+		"wrangler": "^4.67.0"
 	},
 	"dependencies": {
-		"agents": "^0.2.7",
+		"agents": "^0.3.10",
 		"openai": "^5.23.2"
 	}
 }
